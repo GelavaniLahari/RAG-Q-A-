@@ -1,0 +1,4 @@
+venv/
+db/chroma_db
+vectors_debug.json
+Common_FAQ_Hotel_Industry.pdf
